@@ -1,0 +1,82 @@
+{
+  "placeholderImages": [
+    {
+      "id": "app-logo",
+      "description": "PlantDoc Application Logo",
+      "imageUrl": "https://picsum.photos/seed/logo/100/100",
+      "imageHint": "leaf logo"
+    },
+    {
+      "id": "hero-background",
+      "description": "A lush green field of crops under a clear sky.",
+      "imageUrl": "https://picsum.photos/seed/hero/1920/1080",
+      "imageHint": "green field"
+    },
+    {
+      "id": "user-avatar",
+      "description": "Avatar for a generic user.",
+      "imageUrl": "https://picsum.photos/seed/avatar/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "powdery-mildew",
+      "description": "A close-up of a leaf affected by powdery mildew.",
+      "imageUrl": "https://cdn.britannica.com/63/118663-050-FF34ACCE/Powdery-mildew-grapes.jpg",
+      "imageHint": "diseased leaf"
+    },
+    {
+      "id": "black-spot",
+      "description": "A rose leaf with characteristic black spots.",
+      "imageUrl": "https://www.lovethegarden.com/sites/default/files/styles/header_image_xl_retina/public/content/articles/UK_advice-pests-diseases-black-spot_header.jpg.webp",
+      "imageHint": "diseased leaf"
+    },
+    {
+      "id": "rust-disease",
+      "description": "A leaf showing orange-brown rust pustules.",
+      "imageUrl": "https://www.gardenia.net/wp-content/uploads/2023/05/rust-diseases-780x520.webp",
+      "imageHint": "diseased leaf"
+    },
+    {
+      "id": "contact-us",
+      "description": "An image of a person working in a greenhouse, representing support.",
+      "imageUrl": "https://picsum.photos/seed/contact/1200/800",
+      "imageHint": "greenhouse worker"
+    },
+    {
+      "id": "about-us",
+      "description": "A close-up of green leaves with water droplets.",
+      "imageUrl": "https://images.pexels.com/photos/807598/pexels-photo-807598.jpeg",
+      "imageHint": "green leaves"
+    },
+    {
+      "id": "diseased-plant-scan",
+      "description": "A close-up photo of a plant leaf with signs of disease, ready for analysis.",
+      "imageUrl": "https://picsum.photos/seed/analysis/600/400",
+      "imageHint": "diseased plant"
+    },
+    {
+      "id": "downy-mildew",
+      "description": "A leaf showing the fuzzy, downy growth of downy mildew.",
+      "imageUrl": "https://cdn.britannica.com/18/149018-050-C447A6A4/Pearl-millet-Sclerospora-graminicola-downy-mildew.jpg",
+      "imageHint": "fuzzy leaf"
+    },
+    {
+      "id": "early-blight",
+      "description": "A tomato leaf with the classic 'bullseye' lesions of early blight.",
+      "imageUrl": "https://cdn.britannica.com/99/122499-050-734C9D63/Fire-blight-branch-apple-tree.jpg",
+      "imageHint": "spotted leaf"
+    },
+    {
+      "id": "septoria-leaf-spot",
+      "description": "A leaf covered in small, dark spots characteristic of Septoria leaf spot.",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/FetkYJQL4n7taBqjiHSiQ9-1536-80.jpg.webp",
+      "imageHint": "leaf spots"
+    },
+    {
+      "id": "botrytis-blight",
+      "description": "A flower covered in the fuzzy gray mold of Botrytis blight.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Aardbei_Lambada_vruchtrot_Botrytis_cinerea.jpg/800px-Aardbei_Lambada_vruchtrot_Botrytis_cinerea.jpg",
+      "imageHint": "moldy flower"
+    }
+  ]
+}
